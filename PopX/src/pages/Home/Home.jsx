@@ -6,8 +6,8 @@ function Home() {
 
   return (
     <div className="app">
-      <div style={{width:"300px"}} className="card">
-        <h2 style={{marginTop:"280px"}}>Welcome to PopX</h2>
+      <div style={{ width: "300px" }} className="card">
+        <h2 style={{ marginTop: "280px" }}>Welcome to PopX</h2>
         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit,</p>
 
         <button className="create-btn" onClick={() => navigate("/signup")}>

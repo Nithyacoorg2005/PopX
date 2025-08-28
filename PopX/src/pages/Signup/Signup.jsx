@@ -19,7 +19,7 @@ function Signup() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    navigate("/account", { state: formData }); // pass form data
+    navigate("/account", { state: formData });
   };
 
   return (
@@ -63,12 +63,12 @@ function Signup() {
             onChange={handleChange}
           />
 
-          <label  className="radio-label">
+          <label className="radio-label">
             Are you an Agency?<span className="required">*</span>
           </label>
           <div className="radio-group">
             <label >
-              <input 
+              <input
                 type="radio"
                 name="agency"
                 value="yes"

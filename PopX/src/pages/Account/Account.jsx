@@ -1,10 +1,10 @@
 import "./Account.css";
 import { useLocation } from "react-router-dom";
-import { FiCamera } from "react-icons/fi"; // camera icon
+import { FiCamera } from "react-icons/fi"; 
 
 function Account() {
   const location = useLocation();
-  const formData = location.state || {}; // data from signup
+  const formData = location.state || {}; 
 
   return (
     <div  className="account-app">
@@ -14,7 +14,7 @@ function Account() {
         <div className="profile-section">
           <div className="profile-pic-wrapper">
             <img
-              src="https://images.pexels.com/photos/573299/pexels-photo-573299.jpeg" // replace with real profile
+              src="https://images.pexels.com/photos/573299/pexels-photo-573299.jpeg" 
               alt="Profile"
               className="profile-pic"
             />
