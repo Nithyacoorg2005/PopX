@@ -1,0 +1,83 @@
+.account-app {
+  width: 100%;
+  height: 100vh;
+  background-color: #fff;
+  width: 1385px;
+}
+.account-card {
+  background: white;
+  width: 300px;
+  height: 600px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.08);
+  text-align: left;
+  align-items: center;
+  margin-left: 500px;
+}
+
+.account-card h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #e6e6e6;
+  padding-bottom: 10px;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.profile-pic-wrapper {
+  position: relative;
+  width: 90px;
+  height: 90px;
+}
+
+.profile-pic {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e6e6e6;
+}
+
+.edit-icon {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: #7d00ff;
+  color: white;
+  border-radius: 50%;
+  padding: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  border: 2px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-info h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  color: #1f1f1f;
+}
+
+.profile-info .email {
+  font-size: 14px;
+  color: #555;
+  margin-top: 5px;
+}
+
+.description {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.6;
+  border-top: 1px dashed #d3d3d3;
+  padding-top: 15px;
+}
